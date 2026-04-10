@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            color: #fff;
+            text-align: center;
+        }
+        .container {
+            padding: 50px;
+        }
+        h1 {
+            font-size: 3em;
+        }
+        p {
+            font-size: 1.2em;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.6;
+        }
+        .heart {
+            font-size: 3em;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            font-size: 1em;
+            border: none;
+            border-radius: 20px;
+            background: white;
+            color: #ff6b81;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>MI LABLAB 💕</h1>
+    <div class="heart">❤️</div>
+    <p>
+        HI BABY, Thank you for playing with me today and spending your time with me todayyy!!
+
+You know, lablab. Our love shouldn’t be a distraction for us with goals, because the right love adds to your life, not take from it mwehehehe. We’re still suuuuper duper young, we’ll have our time when the time is right, when Papa God decides for us na. Do anything as long as it respects us, as long as it’s for the better and our future. mwheehheeh
+
+It doesn’t have to be perfect, labidabs. It just needs understandings and support kay we both have a life, and we have a life for us. I’ll respect you the way you’ll respect me, lablabbb.
+
+Our love should encourage, respect, and grow with us, anything less isn’t worth our time; So whatever we do, i’ll cherish it, the moments, the laughs, and the late night talks. As long as it’s you i’m listening to, then it’s worth it. I gained motivation to do things ever since you came into my life, not with resentment towards my doings but energy to work for this and that. mwhehehe
+
+Thank you, labidabs for aloooottt💗
+    </p>
+
+    <button onclick="showMessage()">Click Me 💌</button>
+    <p id="hiddenMessage" style="display:none; margin-top:20px;">
+      Love lots mi lablabidabs💗
+    </p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
